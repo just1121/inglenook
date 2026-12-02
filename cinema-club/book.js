@@ -31,50 +31,23 @@ window.FLIPBOOK_BOOK = {
       transcript: []
     },
     {
-      alt: "A doorway at night under a sign reading Cartier Cinema Club, with a red curtain and an usher in uniform.",
+      alt: "Text page on a dark background listing five ideas.",
       transcript: [
-        "Sofia Coppola presents",
-        "Cartier Cinema Club Mini-Festival",
-        "Friday",
-        "Evening screening with hors d’oeuvres, followed by a talk-back and questions",
-        "Saturday",
-        "Late-day screening and moderated panel",
-        "Before the screening: a garden party on the lawn",
-        "or",
-        "After the screening: a party or ball",
-        "Sunday",
-        "Morning brunch and screening, with short remarks by Sofia Coppola"
+        "Cartier Cinema Club at Inglenook: Five Ideas",
+        "1. Cartier Cinema Club Mini-Festival. Sofia Coppola presents a weekend of screenings: Friday night with hors d’oeuvres and a talk-back, Saturday with a moderated panel and a garden party or ball, Sunday brunch with short remarks by Sofia Coppola. Themed conversations with featured guests, an artist’s choice, a communal dinner, and a rare extra special guest.",
+        "2. Telluride (and maybe Venice) Rewind. Two or three films from Telluride (Venice), brought here after the festival wraps for very special screenings. One to two days.",
+        "3. Hollywood and Napa. Luminaries from Hollywood choose a classic Hollywood film, with a talk-back and questions. One to three films over one to three days, interspersed with films about or filmed in Napa Valley.",
+        "4. Sofia Coppola and A24 Team-Up. Special screenings of upcoming and past A24 films.",
+        "5. Classic Comedies of the 1940s. Selected and presented by Francis Ford Coppola, with special guests and events."
       ]
     },
     {
-      alt: "Three photographs: Inglenook bottles in an ice tub, a candlelit table with red flowers in the barrel cave, and a red Cartier concession stand.",
+      alt: "Three photographs: a Cartier Cinema Club doorway at night with a red curtain and an usher, a candlelit table beside wine barrels, and a red Cartier concession stand.",
       transcript: []
     },
     {
-      alt: "A bottle of Inglenook Rubicon beside a vase of flowers on a polished table.",
-      transcript: [
-        "Themes",
-        "Adult Conversation",
-        "A screening with featured guests, focusing on the dynamic of how couples talk about movies (and books, and everything else).",
-        "Adult Conversation #2",
-        "A screening with featured guests, focused on how we influence, and are influenced by, others’ reception of a film. (Your best friend hates a movie you love…)",
-        "Artist’s Choice",
-        "A non-filmic artist chooses a film, with a moderated discussion after.",
-        "Communal Dinner / Banquet",
-        "A special dinner and screening of a film with a notable filmmaker."
-      ]
-    },
-    {
-      alt: "Aerial view of the Inglenook chateau, its courtyard and fountain, framed by tall trees.",
+      alt: "The Inglenook chateau and its courtyard fountain seen from above, framed by tall trees.",
       transcript: []
-    },
-    {
-      alt: "The Inglenook chateau seen through sunlit vineyard rows.",
-      transcript: [
-        "Special Moments",
-        "Rare Extra Special Guest",
-        "An unexpected filmmaker (or other person: Bill Murray, Kirsten Dunst) makes a “surprise” visit to give a 30-second intro to the film. For example, Werner Herzog gives a Herzogian introduction."
-      ]
     },
     {
       alt: "Vineyard rows beneath forested hills in warm light.",
