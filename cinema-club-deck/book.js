@@ -39,7 +39,7 @@ window.FLIPBOOK_BOOK = {
         "3. Telluride and Venice Rewind. Two or three films from Telluride or Venice, brought here after the festival wraps for very special screenings. One to two days.",
         "4. Classic Comedies of the 1940s. Selected and presented by Francis Ford Coppola, with special guests and events.",
         "5. Jonathan Franzen and Melancholia. Writer programs a movie. Conversation to follow the screening.",
-        "6. Couples Conversation. A screening of a given film with featured guests (Zadie Smith and Nick Laird, etc.), focusing on the dynamic of how couples talk about movies, books and everything else.",
+        "6. Couples Conversation. A screening of a film that turns on how couples talk to each other, followed by a conversation with featured guests (Zadie Smith and Nick Laird, etc.) on how couples talk about movies, books and everything else.",
         "7. Creative Couples. A creative couple (Dave Eggers and Vendela Vida; Kirsten Dunst and Jesse Plemons, etc.) chooses a film, with a conversation built around how others influence our views and experience of a movie.",
         "8. Dinner with Alexander Payne. Dinner with Alexander Payne and a film of his choosing, or one of his own. Conversation to follow.",
         "9. Tommy Orange and Lily Gladstone in Conversation. Tommy Orange (Native American writer, bestselling author) and Lily Gladstone choose a film, Native-focused or not.",
