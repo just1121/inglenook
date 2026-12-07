@@ -269,8 +269,8 @@ def write_single_file(out_path, count, manifest_js):
     inline_js = "window.FLIPBOOK_INLINE = " + json.dumps({"images": images}) + ";\n"
 
     tags = {
-        '<script src="book.js"></script>': book_js,
-        '<script src="pages/manifest.js"></script>': manifest_js + inline_js,
+        '''<script>document.write('<script src="book.js?t=' + Date.now() + '"><\\/script>');</script>''': book_js,
+        '''<script>document.write('<script src="pages/manifest.js?t=' + Date.now() + '"><\\/script>');</script>''': manifest_js + inline_js,
     }
     for tag, js in tags.items():
         if tag not in html:
