@@ -35,13 +35,13 @@ window.FLIPBOOK_BOOK = {
       transcript: [
         "Programming Ideas",
         "1. Cartier Ambassadors Choose. Cartier ambassadors choose and discuss a film.",
-        "2. Telluride and Venice Rewind. Two or three films from Telluride or Venice, brought here after the festival wraps for very special screenings. One to two days.",
+        "2. Festival Rewind. Two or three films from Telluride or Venice, brought here after the festival wraps for very special screenings. One to two days.",
         "3. Classic Comedies of the 1940s. With special guests and events.",
-        "4. Jonathan Franzen and Melancholia. Writer programs a movie. Conversation to follow the screening.",
+        "4. Writer Programs a Movie. Jonathan Franzen programs Melancholia. Conversation to follow the screening.",
         "5. Couples Conversation. A screening of a film that turns on how couples talk to each other, followed by a conversation with featured guests (Zadie Smith and Nick Laird, etc.) on how couples talk about movies, books and everything else.",
         "6. Creative Couples. A creative couple (Dave Eggers and Vendela Vida; Kirsten Dunst and Jesse Plemons, etc.) chooses a film, with a conversation built around how others influence our views and experience of a movie.",
         "7. Chef Dinner with a Filmmaker. A chef dinner with Alexander Payne and a film of his choosing, or one of his own. Conversation to follow.",
-        "8. Tommy Orange and Lily Gladstone in Conversation. Tommy Orange (Native American writer, bestselling author) and Lily Gladstone choose a film, Native-focused or not.",
+        "8. Writer and Actor in Conversation. Writer Tommy Orange (Native American, bestselling author) and actor Lily Gladstone choose a film, Native-focused or not.",
         "Special: Surprise Special Guest. An unexpected filmmaker (or other person: Bill Murray) makes a “surprise” visit to give a 30-second intro to the film. For example, Werner Herzog gives a Herzogian introduction."
       ]
     },
