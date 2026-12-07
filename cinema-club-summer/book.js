@@ -21,9 +21,9 @@ window.FLIPBOOK_BOOK = {
       ]
     },
     {
-      alt: "Sofia Coppola at an evening event.",
+      alt: "Sofia Coppola with two guests in a candlelit salon.",
       transcript: [
-        "Sofia Coppola presents an outdoor summer series of film and conversation"
+        "Sofia Coppola presents an outdoor summer film series and conversation"
       ]
     },
     {
