@@ -27,7 +27,7 @@ window.FLIPBOOK_BOOK = {
       ]
     },
     {
-      alt: "A red velvet banquette lounge lit by candles, set against a green planted wall.",
+      alt: "An audience watching an outdoor screen at night under string lights.",
       transcript: []
     },
     {
@@ -46,7 +46,7 @@ window.FLIPBOOK_BOOK = {
       ]
     },
     {
-      alt: "Three photographs: a Cartier Cinema Club doorway at night with a red curtain and an usher, an audience watching an outdoor screen under string lights, and a red Cartier concession stand.",
+      alt: "Three photographs: a Cartier Cinema Club doorway at night with a red curtain and an usher, a red velvet banquette lounge lit by candles, and a red Cartier concession stand.",
       transcript: []
     },
     {

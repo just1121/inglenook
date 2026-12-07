@@ -3,5 +3,5 @@ window.FLIPBOOK_MANIFEST = {
   "pages": 8,
   "width": 540.0,
   "height": 303.75,
-  "version": "d27ce842d8fe"
+  "version": "c92f7df80f9c"
 };
