@@ -21,13 +21,13 @@ window.FLIPBOOK_BOOK = {
       ]
     },
     {
-      alt: "Sofia Coppola with two guests in a candlelit salon.",
+      alt: "An audience watching an outdoor screen at night under string lights, beside a smaller photograph of Sofia Coppola with two guests in a candlelit salon.",
       transcript: [
         "Sofia Coppola presents an outdoor summer film series and conversation"
       ]
     },
     {
-      alt: "An audience watching an outdoor screen at night under string lights.",
+      alt: "A red velvet banquette lounge lit by candles, set against a green planted wall.",
       transcript: []
     },
     {
@@ -46,7 +46,7 @@ window.FLIPBOOK_BOOK = {
       ]
     },
     {
-      alt: "Three photographs: a Cartier Cinema Club doorway at night with a red curtain and an usher, a red velvet banquette lounge lit by candles, and a red Cartier concession stand.",
+      alt: "Three photographs: a Cartier Cinema Club doorway at night with a red curtain and an usher, a Cartier Cinema Club talk with three people seated on stage beneath a screen reading Sofia Coppola, Marie Antoinette, 20th Anniversary, and a red Cartier concession stand.",
       transcript: []
     },
     {
