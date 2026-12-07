@@ -36,7 +36,7 @@ window.FLIPBOOK_BOOK = {
         "Programming Ideas",
         "1. Cartier Ambassadors Choose. Cartier ambassadors choose and discuss a film.",
         "2. Festival Rewind. Two or three films from Telluride or Venice, brought here after the festival wraps for very special screenings. One to two days.",
-        "3. Classic Comedies of the 1940s. With special guests and events.",
+        "3. Classic Comedies of the 1940s. Chosen by Francis Ford Coppola, with special guests and events.",
         "4. Writer Programs a Movie. Jonathan Franzen programs Melancholia. Conversation to follow the screening.",
         "5. Couples Conversation. A screening of a film that turns on how couples talk to each other, followed by a conversation with featured guests (Zadie Smith and Nick Laird, etc.) on how couples talk about movies, books and everything else.",
         "6. Creative Couples. A creative couple (Dave Eggers and Vendela Vida; Kirsten Dunst and Jesse Plemons, etc.) chooses a film, with a conversation built around how others influence our views and experience of a movie.",
