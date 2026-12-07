@@ -21,9 +21,9 @@ window.FLIPBOOK_BOOK = {
       ]
     },
     {
-      alt: "Francis Ford Coppola and Sofia Coppola at an evening event.",
+      alt: "Sofia Coppola at an evening event.",
       transcript: [
-        "Francis Ford Coppola and Sofia Coppola welcome you to a weekend of film and conversation"
+        "Sofia Coppola welcomes you to a weekend of film and conversation"
       ]
     },
     {
@@ -31,23 +31,23 @@ window.FLIPBOOK_BOOK = {
       transcript: []
     },
     {
-      alt: "Text page on a dark background listing ten programming ideas.",
+      alt: "Text page listing ten programming ideas.",
       transcript: [
         "Programming Ideas",
-        "1. Sofia Coppola and A24 Team-Up. Special screenings of upcoming and past A24 films.",
+        "1. Summer Screening Series. A series of outdoor summer screenings.",
         "2. Cartier Ambassadors Choose. Cartier ambassadors choose and discuss a film.",
         "3. Telluride and Venice Rewind. Two or three films from Telluride or Venice, brought here after the festival wraps for very special screenings. One to two days.",
-        "4. Classic Comedies of the 1940s. Selected and presented by Francis Ford Coppola, with special guests and events.",
+        "4. Classic Comedies of the 1940s. With special guests and events.",
         "5. Jonathan Franzen and Melancholia. Writer programs a movie. Conversation to follow the screening.",
         "6. Couples Conversation. A screening of a film that turns on how couples talk to each other, followed by a conversation with featured guests (Zadie Smith and Nick Laird, etc.) on how couples talk about movies, books and everything else.",
         "7. Creative Couples. A creative couple (Dave Eggers and Vendela Vida; Kirsten Dunst and Jesse Plemons, etc.) chooses a film, with a conversation built around how others influence our views and experience of a movie.",
-        "8. Dinner with Alexander Payne. Dinner with Alexander Payne and a film of his choosing, or one of his own. Conversation to follow.",
+        "8. Chef Dinner with a Filmmaker. A chef dinner with Alexander Payne and a film of his choosing, or one of his own. Conversation to follow.",
         "9. Tommy Orange and Lily Gladstone in Conversation. Tommy Orange (Native American writer, bestselling author) and Lily Gladstone choose a film, Native-focused or not.",
         "Special: Surprise Special Guest. An unexpected filmmaker (or other person: Bill Murray) makes a “surprise” visit to give a 30-second intro to the film. For example, Werner Herzog gives a Herzogian introduction."
       ]
     },
     {
-      alt: "Three photographs: a Cartier Cinema Club doorway at night with a red curtain and an usher, a candlelit table beside wine barrels, and a red Cartier concession stand.",
+      alt: "Three photographs: a Cartier Cinema Club doorway at night with a red curtain and an usher, an audience watching an outdoor screen under string lights, and a red Cartier concession stand.",
       transcript: []
     },
     {
