@@ -23,7 +23,7 @@ window.FLIPBOOK_BOOK = {
     {
       alt: "An audience watching an outdoor screen at night under string lights, beside a smaller photograph of Sofia Coppola with two guests in a candlelit salon.",
       transcript: [
-        "Sofia Coppola presents an outdoor summer film series and conversation"
+        "Cartier presents a summer film and conversation series in the Napa Valley"
       ]
     },
     {
