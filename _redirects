@@ -6,3 +6,7 @@
 /cinema-club-summer/* https://just1121.github.io/inglenook/cinema-club-program/ 302
 /cinema-club-film-series https://just1121.github.io/inglenook/cinema-club-program/ 302
 /cinema-club-film-series/* https://just1121.github.io/inglenook/cinema-club-program/ 302
+/cinema-club-napoleon https://just1121.github.io/inglenook/cinema-club-napoleon/ 302
+/cinema-club-napoleon/* https://just1121.github.io/inglenook/cinema-club-napoleon/:splat 302
+/cinema-club-dinner https://just1121.github.io/inglenook/cinema-club-dinner/ 302
+/cinema-club-dinner/* https://just1121.github.io/inglenook/cinema-club-dinner/:splat 302
